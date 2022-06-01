@@ -1,0 +1,36 @@
+You can have 2 territories, to get a territory, go to the Office Trader, scroll-wheel and click on 'select territory Position (experimental)' (you need 20000 what ever is the name of the money).<br/>
+It will open the map, click on the map where you want your territory (after 2 seconds), done.<br/>
+Limitations:<br/>
+- minimum 750m from traders<br/>
+- minimum 750m from spawns<br/>
+- minimum 300m from other 'flags' (Might reduce)<br/>
+- outside of military/factory/city unless enough space to create the territory 50m away from lootSpawn (buildings)<br/>
+At the Coordinates you clicked, it spawned a beacon/flag/radar/whatever is the territory object (Radar for now) AND a basic bunker camp<br/>
+From the Radar (flag?) you can:<br/>
+- Activate Rotation Engine (you can turn your all base)<br/>
+- Add member to the Fast Travel<br/>
+- Change Base Layout<br/>
+- Upgrade your territory<br/>
+- Delete Territory<br/>
+<br/>
+*Activate Rotation Engine:<br/>
+you can turn your all base, it's a bit tricky but it works.<br/>
+- Add member to the Fast Travel<br/>
+up to 4 members, you can add players (10m around the Radar (flag?)) to the FastTravel function on this territory.<br/>
+Each member added increase the level of the base attack, 4 members +4 levels.<br/>
+*Change Base Layout:<br/>
+Several base layouts available at each level, you can spawn it after restart (cheaper) or right now (more expensive) in any case, you MUST MOVE YOUR VEHICLES away from the base (at least 40m) or they might be destroyed.<br/>
+*Upgrade your territory:<br/>
+You can upgrade up to level 6, increase level add different (bigger) layouts, <br/>
+Increase the FastTravel accuracy, LvL 1 = 1000m, LvL 2 = 800m, LvL 3 = 600m, LvL 4 = 400m, LvL 5 = 200m, LvL 6 = 80m.<br/>
+*Delete Territory:<br/>
+Boom, gone, no refund.<br/>
+<br/>
+FastTravel:<br/>
+You can FastTravel from spawn Zone, you must spawn as "Bambie" not "Survivor", be in freefall at least 300m above the ground.<br/>
+Limitations:
+- Maximum 3 FastTravel positions.<br/>
+<br/>
+Base Attack: (WMS_InfantryProgram)<br/>
+Based on 10 levels (Like Exile), combination of Territory level (1 to 6) and Friends fastTravelers (0 to 4), the player who trigger the base attack (usually the owner, USUALLY) will get a base attack notification (logged in map/log).<br/>
+Higher is the level harder is the attack, in any case they will get reinforcement and probably wreck your ass.<br/>
