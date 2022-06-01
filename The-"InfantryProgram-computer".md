@@ -1,0 +1,4 @@
+The full description will come later but:
+When you build the computer, you should be able to "Activate Spawn Beacon", The computer will then become a new spawn point (for yourself only).
+You can also "Halo Jump" from the computer, it's not free tho:
+Mouse wheel, "Halo Jump", click on the map where you want to jump, pack the computer, wait for it. The accuracy depends of your respect level.
