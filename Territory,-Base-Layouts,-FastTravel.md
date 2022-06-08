@@ -12,6 +12,7 @@ From the Radar (flag?) you can:<br/>
 - Change Base Layout<br/>
 - Upgrade your territory<br/>
 - Delete Territory<br/>
+- Activate Safety Perimeter (for some layouts)<br/>
 <br/>
 "Activate Rotation Engine:"<br/>
 you can turn your all base, it's a bit tricky but it works.<br/>
@@ -25,6 +26,8 @@ You can upgrade up to level 6, increase level add different (bigger) layouts, <b
 Increase the FastTravel accuracy, LvL 1 = 1000m, LvL 2 = 800m, LvL 3 = 600m, LvL 4 = 400m, LvL 5 = 200m, LvL 6 = 80m.<br/>
 "Delete Territory:"<br/>
 Boom, gone, no refund.<br/>
+"Activate Safety Perimeter:"<br/>
+Safety Perimeter will prevent NPCs (OPFOR) to get in your base, well, every punk walking through walls will get "Rocket Man" in the sky.<br/>
 <br/>
 FastTravel:<br/>
 You can FastTravel from spawn Zone, you must spawn as "Bambie" not "Survivor", be in freefall at least 300m above the ground.<br/>
