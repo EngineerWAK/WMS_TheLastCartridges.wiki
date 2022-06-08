@@ -1,8 +1,8 @@
-The trader Zone IS NOT A SAFE ZONE, NPC can get inside, open doors, steal your vehicle or kill you in there.<br/>
+_**The trader Zone**_ IS NOT A SAFE ZONE, NPC can get inside, open doors, steal your vehicle or kill you in there.<br/>
 In the trader Zone you can sell vehicles/crates (directly from the vehicle/crate), mouse wheel, "sell Inventory" or/and "Sell Vehicle/Crate",<br/>
 you need to be the "Owner" of what ever you try to sell.<br/>
 
-The traders are those weird dudes in the trader Zone who doesn't move.<br/>
+_**The traders**_ are those weird dudes in the trader Zone who doesn't move.<br/>
 They can't be killed.<br/>
 They are Civilian class.<br/>
 They do nothing else than selling you things like weapons, bags, tanks, choppers, drinks or medical stuff.<br/>
@@ -22,7 +22,7 @@ You can call a Medical Paradrop at your "almost" dead friend position.<br/>
 You can buy a Halo Jump.<br/>
 If you want to SELL something, Anything that can fit in an inventory, you go to the green container in the trader zone, you put what ever you want to sell inside, mouse wheel "Sell Inventory".<br/>
 
-The "Green Container":<br/>
+_**The "Green Container"**_:<br/>
 The Green Container is your best friend, you can sell ANY items from it's inventory.<br/>
 You can buy ammo for your primary Weapon.<br/>
 You can buy cash to share money with your friends.<br/>
