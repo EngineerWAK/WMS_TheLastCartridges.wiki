@@ -13,17 +13,17 @@ From the Radar (flag?) you can:<br/>
 - Upgrade your territory<br/>
 - Delete Territory<br/>
 <br/>
-*Activate Rotation Engine:<br/>
+_"Activate Rotation Engine:"_ <br/>
 you can turn your all base, it's a bit tricky but it works.<br/>
-- Add member to the Fast Travel<br/>
+_"Add member to the Fast Travel:"_ <br/>
 up to 4 members, you can add players (10m around the Radar (flag?)) to the FastTravel function on this territory.<br/>
 Each member added increase the level of the base attack, 4 members +4 levels.<br/>
-*Change Base Layout:<br/>
+_"Change Base Layout:"_ <br/>
 Several base layouts available at each level, you can spawn it after restart (cheaper) or right now (more expensive) in any case, you MUST MOVE YOUR VEHICLES away from the base (at least 40m) or they might be destroyed.<br/>
-*Upgrade your territory:<br/>
+_"Upgrade your territory:"_ <br/>
 You can upgrade up to level 6, increase level add different (bigger) layouts, <br/>
 Increase the FastTravel accuracy, LvL 1 = 1000m, LvL 2 = 800m, LvL 3 = 600m, LvL 4 = 400m, LvL 5 = 200m, LvL 6 = 80m.<br/>
-*Delete Territory:<br/>
+_"Delete Territory:"_ <br/>
 Boom, gone, no refund.<br/>
 <br/>
 FastTravel:<br/>
