@@ -22,7 +22,7 @@ You can call a Medical Paradrop at your "almost" dead friend position.<br/>
 You can buy a Halo Jump.<br/>
 If you want to SELL something, Anything that can fit in an inventory, you go to the green container in the trader zone, you put what ever you want to sell inside, mouse wheel "Sell Inventory".<br/>
 
-The "Green Container":
+The "Green Container":<br/>
 The Green Container is your best friend, you can sell ANY items from it's inventory.<br/>
 You can buy ammo for your primary Weapon.<br/>
 You can buy cash to share money with your friends.<br/>
