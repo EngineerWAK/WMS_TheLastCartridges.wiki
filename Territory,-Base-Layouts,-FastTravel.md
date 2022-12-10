@@ -37,3 +37,7 @@ Limitations:
 Base Attack: (WMS_InfantryProgram)<br/>
 Based on 10 levels (Like Exile), combination of Territory level (1 to 6) and Friends fastTravelers (0 to 4), the player who trigger the base attack (usually the owner, USUALLY) will get a base attack notification (logged in map/log).<br/>
 Higher is the level harder is the attack, in any case they will get reinforcement and probably wreck your ass.<br/>
+
+Available Layouts: (test for wiki)<br/>
+Over Water, Level 6:
+![20220919163323_1](https://user-images.githubusercontent.com/37033689/206825052-35420d76-f240-46ec-9f78-7076e29af5d5.jpg)
