@@ -39,5 +39,9 @@ Based on 10 levels (Like Exile), combination of Territory level (1 to 6) and Fri
 Higher is the level harder is the attack, in any case they will get reinforcement and probably wreck your ass.<br/>
 
 Available Layouts: (test for wiki)<br/>
-Over Water, Level 6:
+FOB 70x70, Level 6:<br/>
+![20221003171306_1](https://user-images.githubusercontent.com/37033689/206825184-f1b88a2d-70dc-4e1b-9b74-ef65b6274a60.jpg)
+Twin Helipads, Level 6:<br/>
+![20220118142931_1](https://user-images.githubusercontent.com/37033689/206825239-f7cba700-c353-4900-aa46-1704cb636567.jpg)
+Over Water, Level 6:<br/>
 ![20220919163323_1](https://user-images.githubusercontent.com/37033689/206825052-35420d76-f240-46ec-9f78-7076e29af5d5.jpg)
