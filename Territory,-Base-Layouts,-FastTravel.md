@@ -30,7 +30,7 @@ Boom, gone, no refund.<br/>
 Safety Perimeter will prevent NPCs (OPFOR) to get in your base, well, every punk walking through walls will get "Rocket Man" in the sky.<br/>
 <br/>
 FastTravel:<br/>
-You can FastTravel from spawn Zone, you must spawn as "Bambie" not "Survivor", be in freefall at least 300m above the ground.<br/>
+You can FastTravel from spawn Zone, you must spawn as "Bambie", be in freefall at least 300m above the ground.<br/>
 Limitations:
 - Maximum 3 FastTravel positions.<br/>
 <br/>
