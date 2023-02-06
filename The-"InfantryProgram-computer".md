@@ -9,6 +9,8 @@ _"Pack the Computer"_, to move it somewhere else, you can have only one Computer
 _"Activate Spawn Beacon"_, the computer will then become a new spawn point (for yourself only).<br/>
 _"Halo Jump"_ from the computer, the accuracy depends of your respect level.<br/>
 _"Meds Emergency Drop 3000$"_, paradrop a crate with medical supplies, select position on the map.<br/>
+_"Weapon Emergency Drop 3000$"_, paradrop a weapon crate with ammo, select position on the map.<br/>
+_"Judgement Day 5000$"_, 10 waves of NPCs will come to kick your ass, Urban environment ONLY.<br/>
 if you have 'FilesSecret'+'FileNetworkStructure'+'FileTopSecret' in your inventory and 'B_RadioBag_01_wdl_F' on your back, you can activate<br/>
 _"Quantum Radar"_ which will show you on the map all the NPC's roaming vehicles for 5 minutes.<br/>
 
