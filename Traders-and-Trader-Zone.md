@@ -13,14 +13,16 @@ Types of traders: <br/>
 "SpecOps Items", "SpecOps Explo",<br/>
 "Unarmed Vehicles", "Armed Vehicles,<br/>
 "Air Unarmed, Air Armed".<br/>
-(No boat trader yet, no "Wast Dump").<br/>
+(no "Wast Dump" like in Exile mode).<br/>
 You CAN NOT sell anything to the traders dudes.<br/>
 The "Office" Trader got some special "Business":<br/>
 You can buy a territory.<br/>
 You can sell Respect for Money.<br/>
 You can call a Medical Paradrop at your "almost" dead friend position.<br/>
+You can call a Weapon Crate Paradrop.<br/>
 You can buy a Halo Jump.<br/>
-If you want to SELL something, Anything that can fit in an inventory, you go to the green container in the trader zone, you put what ever you want to sell inside, mouse wheel "Sell Inventory".<br/>
+You can buy skills like: Advanced Engineer, Doctor or Explosives specialist.<br/>
+If you want to SELL something, Anything that can fit in an inventory, you go to the Green Container in the trader zone, you put what ever you want to sell inside, mouse wheel "Sell Inventory".<br/>
 
 _**The "Green Container"**_:<br/>
 The Green Container is your best friend, you can sell ANY items from it's inventory.<br/>
