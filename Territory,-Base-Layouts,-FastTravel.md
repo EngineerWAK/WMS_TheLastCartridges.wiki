@@ -4,6 +4,7 @@ Limitations:<br/>
 - minimum 750m from traders<br/>
 - minimum 750m from spawns<br/>
 - minimum 300m from other 'flags' (Might reduce)<br/>
+- minimum 100m from land for over water territories<br/>
 - outside of military/factory/city unless enough space to create the territory 50m away from lootSpawn (buildings)<br/>
 At the Coordinates you clicked, it spawned a beacon/flag/radar/whatever is the territory object (Radar for now) AND a basic bunker camp<br/>
 From the Radar (flag?) you can:<br/>
