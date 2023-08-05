@@ -56,3 +56,7 @@ Over Water, Level 6:<br/>
 <br/>
 Armed Logistic Pod, Level 6:<br/>
 ![20220228124534_1](https://user-images.githubusercontent.com/37033689/206825422-7a2fbddb-2a55-41b4-8db9-7e33bfe74375.jpg)
+<br/>
+SOG Prairie Fire, Level 6:<br/>
+![20230805110503_1](https://github.com/EngineerWAK/WMS_TheLastCartridges/assets/37033689/d9c9f98a-a709-4cd5-94dc-84f997aab292)
+
