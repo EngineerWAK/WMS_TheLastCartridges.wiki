@@ -1,4 +1,4 @@
-Welcome to the WMS_TheLastCartridges wiki!
+Welcome to the WMS_TheLastCartridges wiki!<br/>
 <br/>
 If you come from the world of Exile Mod, you will see that few things look similar but A LOT of things are totally different.<br/>
 <br/>
@@ -11,4 +11,7 @@ You can sell ANY items from the Green Container at the Trader Zone. just put you
 <br/>
 You can sell vehicles you get from missions or stolen vehicles from the NPCs in the Trader Zone,<br/>
 Just get in the zone and you will have a Mouse-wheel menu on the vehicle/crate to sell it.<br/>
+<br/>
+![20231206122802_1](https://github.com/EngineerWAK/WMS_TheLastCartridges/assets/37033689/913eb42c-6a0a-462d-97c5-57db78d724e6)
+<br/>
 You can NOT sell vehicles from spawn zone or random vehicles you find.<br/>
