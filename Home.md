@@ -7,6 +7,8 @@ You need to learn ACE interaction!<br/>
 DO NOT Exit the server with "Escape/abort", "Alf f4" or what ever,<br/>
 You can keep your stuff if you logout with ACE self Action "Save and Disconnect".<br/>
 <br/>
+![20231206192617_1](https://github.com/EngineerWAK/WMS_TheLastCartridges/assets/37033689/e5b78d60-6f28-4a9f-8ceb-6403206bdc86)
+<br/>
 You can sell ANY items from the Green Container at the Trader Zone. just put your items inside and "Sell Inventory".<br/>
 <br/>
 You can sell vehicles you get from missions or stolen vehicles from the NPCs in the Trader Zone,<br/>
