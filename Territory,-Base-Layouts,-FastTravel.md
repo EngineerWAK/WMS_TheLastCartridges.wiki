@@ -61,6 +61,6 @@ SOG Prairie Fire, Level 6:<br/>
 ![20230805110503_1](https://github.com/EngineerWAK/WMS_TheLastCartridges/assets/37033689/d9c9f98a-a709-4cd5-94dc-84f997aab292)
 <br/>
 CUP The Base Next To The Pond, Level 6:<br/>
-<img width="2560" height="1440" alt="20260509154803_1" src="https://github.com/user-attachments/assets/eab23de9-0b84-40e4-b078-d4f5d52dc12e" />
+![20260509154803_1](https://github.com/user-attachments/assets/eab23de9-0b84-40e4-b078-d4f5d52dc12e)
 
 
